@@ -1,0 +1,1 @@
+import{n as e}from"./scene.B1A39vK5.js";var t=document.querySelector(`[data-reel="ai"]`),n=t.querySelector(`[data-film="years"]`),r=t.querySelector(`[data-year]`);e(t,{2:function(){let e=n.currentTime/.036%184;r.textContent=String(e<14?2024:e<61?Math.max(2016,2024-Math.floor((e-14)/3.5)):Math.min(2024,2017+Math.floor((e-61)/13)))}});

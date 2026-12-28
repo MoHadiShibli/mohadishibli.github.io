@@ -1,0 +1,1 @@
+import{l as e}from"./hear.DlXDAAA2.js";import{t}from"./reel.DaYcAOD2.js";var n=document.querySelector(`[data-reel="board"]`);t(n),n.querySelector(`.down`).addEventListener(`click`,()=>e(n.offsetHeight/n.dataset.keys.split(`,`).length));
